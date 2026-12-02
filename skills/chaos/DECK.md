@@ -7,8 +7,8 @@ Two suits. **Bits** shipped somewhere real; riff on their mechanism, don't rerun
 ## Bits
 
 1. **The overwhelming swarm**: up to 2,200 boids chase the cursor; clicking scatters them and the page shouts BEES!; there is no product. Shipped: bzbzbzbz.bz. Why it lands: total commitment plus escalation; the site believes in bees so you don't have to.
-2. **The a11y control is the punchline**: the pause button for the swarm says "shoo bees" / "release the bees." Shipped: bzbzbzbz.bz (v1). Why: the compliance requirement became the best line; nobody expects WCAG to be funny.
-3. **The 404 is the best page**: a sea monster lives at the error page; people 404 on purpose. Shipped: dr.eamer.dev (Sea Monster 404). Why: the page nobody designs is the page nobody forgets.
+2. **The a11y control is the punchline**: the pause button for the swarm says "shoo bees" / "release the bees." Shipped: bzbzbzbz.bz (v1). Why: the compliance requirement became a punchline; nobody expects WCAG to be funny.
+3. **The 404 is a destination**: a sea monster lives at the error page; people 404 on purpose. Shipped: dr.eamer.dev (Sea Monster 404). Why: the page nobody designs is the page nobody forgets.
 4. **The domain is the entire pitch**: gofuckyourself.mom serves insults; lololololol.lol exists; bzbzbzbz.bz buzzes. Shipped: the domain portfolio. Why: the URL does the marketing before the page loads.
 5. **Deadpan receipts**: "Community-submitted. Editor-approved. Screenshots and receipts." Three fragments, no sales pitch. Shipped: fuckthis.tech README. Why: fragments move faster than sentences; deadpan trusts the reader.
 6. **Absurd precision**: "~1044 entries, read+written live" instead of "a growing collection." Shipped: insults/CLAUDE.md. Why: a number is a fact; facts are funnier than adjectives.
@@ -31,7 +31,7 @@ Two suits. **Bits** shipped somewhere real; riff on their mechanism, don't rerun
 
 20. **The page keeps the subject's own secret.** On a writeup *about* someone hiding things in a system and a careful reader finding them, hide one dry line where that exact reader will look (the console) so the medium re-enacts the story. (Landed: a Linux root-compromise post greets anyone who opens devtools with "I knew you'd be the type to look here," then hands them the read-only checklist. Builds on card 18's console-confession, but here the joke *is* the subject: a post about poking systems rewards poking the post.)
 
-21. **The letter that isn't for you**: a real 3,750-year-old customer complaint (Nanni to Ea-nasir, about bad copper) lies very rarely in the dungeon; reading it never uses it up, because it is not addressed to you; Ea-nasir runs the magic shop, and handing it over gets the whole family a tenth off. Copper is not mentioned. Shipped: Naqbu (dr.eamer.dev/games/naqbu). Why it lands: the world's most famous complaint needs no punchline; the shopkeeper's refusal to discuss copper is the punchline.
+21. **The letter that isn't for you**: a real 3,750-year-old customer complaint (Nanni to Ea-nasir, about bad copper) lies very rarely in the dungeon; reading it never uses it up, because it is not addressed to you; Ea-nasir runs the magic shop, and handing it over gets the whole family a tenth off. Copper is not mentioned. Shipped: Naqbu (dr.eamer.dev/games/naqbu). Why it lands: the ancient complaint needs no punchline; the shopkeeper's refusal to discuss copper is the punchline.
 
 ## Constraints
 
@@ -46,5 +46,5 @@ Two suits. **Bits** shipped somewhere real; riff on their mechanism, don't rerun
 30. **Absurd metric, real dashboard.** Track something nobody needed measured, with production-grade rigor.
 31. **The cursor is a character.** Predator, prey, or celebrity: the page has an opinion about where you point.
 32. **Let the data be the joke.** No gags in the chrome; pick a dataset that's funny and present it completely straight.
-33. **The pause button is part of the joke.** Whatever moves, its stop control gets the best label on the page.
+33. **The pause button is part of the joke.** Whatever moves, its stop control gets a playful label.
 34. **Commit to a bit involving bees.** Historically reliable.
