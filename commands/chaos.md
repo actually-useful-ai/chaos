@@ -28,4 +28,4 @@ Any doubt about register or blast radius → present 2-3 options, one recommende
 
 ## Afterward
 
-If the result ships, append a card to skills/chaos/DECK.md (one line for the bit, one for why it landed), commit `deck: <name>`, and push.
+If the result ships and the user keeps it, draft a card (one line for the bit, where it shipped, and one for why it landed). Show the exact proposed public text to the user for review, omitting private project details and infrastructure. After approval, offer to add it to `skills/chaos/DECK.md` in a writable source checkout; an installed plugin copy may not be writable or contain a Git repository. Commit, push, or submit a contribution only when the user explicitly requests that step.

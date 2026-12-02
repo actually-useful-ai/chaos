@@ -30,7 +30,7 @@ No flags, no modes. Decide from context, in this order:
 3. **Commit to the bit.** Half-committed whimsy reads as a mistake. The bee page has no explanation, no "just for fun!" disclaimer; it simply believes in bees.
 4. **Dry beats wacky.** Deadpan documentation of something ridiculous outperforms zany presentation of something normal. "A swarm of bees. That's it. That's the site."
 5. **Specifics beat adjectives.** "~1044 entries, read+written live" is funnier than "a rich collection." Absurd precision is a reliable laugh.
-6. **Accessibility is part of the bit, never in tension with it.** Moving chaos gets a pause control and respects `prefers-reduced-motion`; flashing stays under WCAG 2.3.1 limits; the screen-reader description of the joke should itself be funny. The "shoo bees" button is the canon: the a11y control was the best line on the page.
+6. **Accessibility is part of the bit, never in tension with it.** Moving chaos gets a pause control and respects `prefers-reduced-motion`; flashing stays under WCAG 2.3.1 limits; accessible descriptions must be clear and accurate, and control labels must make their action clear. Describe the joke without requiring humor to understand or operate it.
 7. **Escalation is a structure.** "It keeps getting worse" (click → MORE bees) is the most dependable comic engine in software.
 8. **Never undermine trust in correctness.** The joke lives next to the work, not inside its load-bearing parts. Data stays right, forms still submit, money is never funny.
 
@@ -47,9 +47,10 @@ Draw by relevance, not randomness: pick the cards whose *mechanism* fits the cur
 
 When a /chaos result ships and the user keeps it:
 
-1. Append one new card to `DECK.md` in the matching suit: the bit in one line, where it shipped, and one line on why it landed.
-2. Commit to this plugin's repo with a message like `deck: <bit name>` and push.
-3. That's the whole ceremony. The deck is a public joke collection; growing it is the point.
+1. Draft one new card for the matching suit: the bit in one line, where it shipped, and one line on why it landed. Omit private project details and infrastructure.
+2. Show the exact proposed public text to the user for review before editing the deck.
+3. After approval, offer to add the card to `DECK.md` in a writable source checkout. An installed plugin copy may not be writable or contain a Git repository; if no source checkout is available, provide the approved text for a manual contribution.
+4. Commit, push, or submit a contribution only when the user explicitly requests that step.
 
 If the user kills a proposed bit, note nothing. Rejected jokes don't need a graveyard.
 

@@ -1,11 +1,9 @@
-# /chaos design (2026-06-09)
+# Chaos design rationale
 
-Brainstormed and approved in session. Decisions:
+I use three behaviors without flags: remix a named target, inject a bit into work in progress, or deal creative constraints before a build. The context determines which behavior fits.
 
-- **Three behaviors, dynamic dispatch, no flags**: remix (target named) > inject (build in flight) > deal (blank slate). Luke: "I like all three... applied dynamically."
-- **Confidence-scaled taste gate**: apply directly when clear + additive + reversible; deal 2-3 options when in doubt. Luke: "B if in doubt, A/C if clear."
-- **Home**: public plugin `actually-useful-ai/chaos` (option A over private skill or humanize bundling).
-- **Shape**: approach 3 of 3 ("dealer + harvest loop"): a curated deck seeded from Luke's shipped work, plus a rule that every shipped /chaos result appends a card. Chosen over deck-only (goes stale) and pure-judgment (drifts generic): the deck makes the skill more like Luke over time.
-- **Rules source**: the humanize plugin's "Voice: A Little Chaos" section plus precedents from the bzbzbzbz build (a11y as part of the bit, escalation as comic engine, register check).
+I apply a change directly when it is clear, additive, and reversible. When the register or scope is uncertain, I offer two or three options and wait for a choice. One bit per surface keeps the joke from competing with the work.
 
-Out of scope: scripts, MCP, any engine. Markdown only.
+I keep a deck of shipped examples and creative constraints to ground new ideas in specific mechanisms. Reviewed contributions let the deck grow without automatically publishing private project details. Accessible descriptions stay clear and accurate, and moving elements need pause controls and reduced-motion support.
+
+The plugin is Markdown only, with no scripts or runtime engine.
