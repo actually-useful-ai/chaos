@@ -1,0 +1,12 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Editor swap and backup files
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp

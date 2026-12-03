@@ -21,10 +21,10 @@ Hard rules: one chaotic element per surface. Never in API references, stress-pat
 
 ## The deck
 
-`skills/chaos/DECK.md` holds the cards in two suits: **bits** that shipped somewhere real (an overwhelming bee swarm that chases your cursor, a 404 with a sea monster, a README that insults the reader exactly once) and **constraints** for deal mode. Every time a `/chaos` result ships, the deck gains a card. It starts as a portrait of one person's taste and keeps growing.
+`skills/chaos/DECK.md` holds the cards in two suits: **bits** that shipped somewhere real (an overwhelming bee swarm that chases your cursor, a 404 with a sea monster, a README that insults the reader exactly once) and **constraints** for deal mode. When a `/chaos` result ships, a reviewed contribution can add it to the deck. It starts as a portrait of one person's taste and keeps growing.
 
-Card 25 is "Commit to a bit involving bees." Historically reliable.
+Card 34 is "Commit to a bit involving bees." Historically reliable.
 
 ## License
 
-MIT. Author: Luke Steuber ([lukesteuber.com](https://lukesteuber.com)).
+[MIT](LICENSE). Copyright (c) 2026 Luke Steuber.
